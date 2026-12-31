@@ -26,6 +26,19 @@ A selection of my work across 24 repositories. [All pull requests](https://githu
 <tr><td width="38%"><a href="https://github.com/lenskit/lkpy/pull/1299"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/starscope-still.svg"><img width="100%" src="assets/starscope.svg" alt="A telescope under a pulsing constellation"></picture></a></td><td><h3><a href="https://github.com/lenskit/lkpy/pull/1299">LensKit</a></h3><p>Counting unique recommendations with Rust and Arrow, and measuring when cached NumPy IDs are faster.</p><a href="https://github.com/lenskit/lkpy/pull/1299">PR #1299 →</a></td></tr>
 </table>
 
+### Recently merged
+
+Latest 10 public PRs, grouped by repository. The date and title show the newest merge in each group.
+
+<!-- recent-merges:start -->
+<ul>
+<li><strong>OpenAgentHQ/openagent-eval</strong> · 2026-12-30<br>docs(examples): evaluate a local RAG pipeline with the SDK and CLI<br><a href="https://github.com/OpenAgentHQ/openagent-eval/pull/708">#708</a> · <a href="https://github.com/OpenAgentHQ/openagent-eval/pull/716">#716</a> · <a href="https://github.com/OpenAgentHQ/openagent-eval/pull/715">#715</a> · <a href="https://github.com/OpenAgentHQ/openagent-eval/pull/711">#711</a> · <a href="https://github.com/OpenAgentHQ/openagent-eval/pull/673">#673</a> · <a href="https://github.com/OpenAgentHQ/openagent-eval/pull/671">#671</a> · <a href="https://github.com/OpenAgentHQ/openagent-eval/pull/483">#483</a></li>
+<li><strong>Priyanshu-byte-coder/devtrack</strong> · 2026-12-30<br>fix(cv): avoid overstating repository coverage in the merged PR summary<br><a href="https://github.com/Priyanshu-byte-coder/devtrack/pull/5547">#5547</a></li>
+<li><strong>apache/burr</strong> · 2026-12-30<br>Keep previously built graphs unchanged when reusing GraphBuilder<br><a href="https://github.com/apache/burr/pull/1117">#1117</a></li>
+<li><strong>data-apis/array-api-compat</strong> · 2026-12-29<br>Preserve complex components and signed zeros in the PyTorch round implementation<br><a href="https://github.com/data-apis/array-api-compat/pull/499">#499</a></li>
+</ul>
+<!-- recent-merges:end -->
+
 <details>
 <summary>21 more repositories · ML systems, evaluation and data tools</summary>
 
