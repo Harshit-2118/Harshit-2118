@@ -1,17 +1,17 @@
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="assets/mobile-day-still.svg"><source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/mobile-still.svg"><source media="(max-width: 600px)" srcset="assets/v3/bay-mobile.svg"><source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="assets/day-still.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/nightline-still.svg"><img width="100%" src="assets/v3/bay.svg" alt="Harshit Upadhyay · ML systems and open source · Four trains cross the bay from sunrise to moonlight"></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="assets/station/mobile-day-still.svg"><source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/station/mobile-still.svg"><source media="(max-width: 600px)" srcset="assets/station/bay-mobile.svg"><source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="assets/station/day-still.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/station/nightline-still.svg"><img width="100%" src="assets/station/bay.svg" alt="Harshit Upadhyay · LLM research and evaluation · Four trains cross the bay from sunrise to moonlight"></picture>
 
-I build ML experiments and contribute to open-source libraries. I’m especially interested in what happens when two implementations that should agree give different answers.
+<p align="center"><a href="#selected-projects"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/station/nav-projects-still.svg"><img width="24%" src="assets/station/nav-projects.svg" alt="Projects"></picture></a><a href="#open-source"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/station/nav-open-still.svg"><img width="24%" src="assets/station/nav-open.svg" alt="Open source"></picture></a><a href="https://harshit-2118.github.io/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/station/nav-portfolio-still.svg"><img width="24%" src="assets/station/nav-portfolio.svg" alt="Portfolio"></picture></a><a href="https://github.com/Harshit-2118/Harshit-2118/issues/new?title=Hello%20Harshit"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/station/nav-contact-still.svg"><img width="24%" src="assets/station/nav-contact.svg" alt="Contact via public GitHub issue"></picture></a></p>
 
-[Repositories](https://github.com/Harshit-2118?tab=repositories) · [Pull requests](https://github.com/pulls?q=is%3Apr+author%3AHarshit-2118+is%3Apublic) · [Issues](https://github.com/issues?q=is%3Aissue+author%3AHarshit-2118+is%3Apublic)
+I study how to evaluate language models and when a larger model is worth the extra cost. I also contribute fixes and tests to open-source ML libraries.
 
 ## Selected projects
 
 <table><tr>
-<td width="50%" valign="top"><a href="https://github.com/Harshit-2118/llm-budget-lab"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/signals-still.svg"><img width="100%" src="assets/v3/signals-cycle.svg" alt="Three radio dishes receiving signals under a turquoise sky"></picture></a><h3><a href="https://github.com/Harshit-2118/llm-budget-lab">LLM Budget Lab</a></h3><p>When is a second model worth the cost? I tested routing low-confidence banking queries from MiniLM to Qwen. On 2,246 queries, the average gain was just 0.17 percentage points.</p><p><a href="https://github.com/Harshit-2118/llm-budget-lab/blob/main/docs/DECISIONS.md">Read the decision log →</a></p></td>
-<td width="50%" valign="top"><a href="https://github.com/Harshit-2118/ReviewSense-IMDB"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/cinema-still.svg"><img width="100%" src="assets/v3/cinema-rooftop-cycle.svg" alt="An orange cat jumps onto the cinema roof and back down at dusk"></picture></a><h3><a href="https://github.com/Harshit-2118/ReviewSense-IMDB">ReviewSense</a></h3><p>Which words make a review sound positive? Change a sentence and see how the prediction shifts. A calibrated linear SVM scored 90.55% on 25,000 IMDb reviews.</p><p><a href="https://reviewsense-imdb.streamlit.app/">Try the demo →</a></p></td>
+<td width="50%" valign="top"><a href="https://github.com/Harshit-2118/llm-budget-lab"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/signals-still.svg"><img width="100%" src="assets/station/signals-cycle.svg" alt="Radio dishes tracking a signal"></picture></a><h3><a href="https://github.com/Harshit-2118/llm-budget-lab">LLM Budget Lab</a></h3><p>When is a second model worth the cost? I tested routing low-confidence banking queries from MiniLM to Qwen. Across 2,246 exploratory queries, the average gain was just 0.17 percentage points.</p><p><a href="https://github.com/Harshit-2118/llm-budget-lab/blob/main/docs/DECISIONS.md">Read the decision log →</a></p></td>
+<td width="50%" valign="top"><a href="https://github.com/Harshit-2118/ReviewSense-IMDB"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/cinema-still.svg"><img width="100%" src="assets/station/cinema-rooftop-cycle.svg" alt="An orange cat jumps onto the cinema roof and back down"></picture></a><h3><a href="https://github.com/Harshit-2118/ReviewSense-IMDB">ReviewSense</a></h3><p>Which words make a review sound positive? Change a sentence and see how the prediction shifts. A calibrated linear SVM scored 90.55% on 25,000 IMDb reviews.</p><p><a href="https://reviewsense-imdb.streamlit.app/">Try the demo →</a></p></td>
 </tr><tr>
-<td width="50%" valign="top"><a href="https://github.com/Harshit-2118/quasi-hex-project"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/hex-still.svg"><img width="100%" src="assets/v3/hex-cycle.svg" alt="A map pin hovers over a hexagonal island"></picture></a><h3><a href="https://github.com/Harshit-2118/quasi-hex-project">Quasi-Hex</a></h3><p>A three-word address for each of 6.8 trillion grid cells. Enter a location, then decode the phrase to find the center of its cell.</p><p><a href="https://github.com/Harshit-2118/quasi-hex-project">Explore the grid →</a></p></td>
-<td width="50%" valign="top"><a href="https://github.com/Harshit-2118/IPO-Analysis"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/atlas-still.svg"><img width="100%" src="assets/v3/atlas-cycle.svg" alt="A chart above the city skyline"></picture></a><h3><a href="https://github.com/Harshit-2118/IPO-Analysis">IPO Atlas</a></h3><p>Can subscription demand predict listing gains? I tested a ridge model against a median baseline on 98 Indian IPOs.</p><p><a href="https://github.com/Harshit-2118/IPO-Analysis">See the backtest →</a></p></td>
+<td width="50%" valign="top"><a href="https://github.com/Harshit-2118/quasi-hex-project"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/hex-still.svg"><img width="100%" src="assets/station/hex-cycle.svg" alt="A map pin hovers over a hexagonal island"></picture></a><h3><a href="https://github.com/Harshit-2118/quasi-hex-project">Quasi-Hex</a></h3><p>A three-word address for each of 6.8 trillion grid cells. Enter a location, then decode the phrase to find the center of its cell.</p><p><a href="https://github.com/Harshit-2118/quasi-hex-project">Explore the grid →</a></p></td>
+<td width="50%" valign="top"><a href="https://github.com/Harshit-2118/IPO-Analysis"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/atlas-still.svg"><img width="100%" src="assets/station/atlas-cycle.svg" alt="A chart above the city skyline"></picture></a><h3><a href="https://github.com/Harshit-2118/IPO-Analysis">IPO Atlas</a></h3><p>Can subscription demand predict listing gains? I tested a ridge model against a median baseline on 98 Indian IPOs.</p><p><a href="https://github.com/Harshit-2118/IPO-Analysis">See the backtest →</a></p></td>
 </tr></table>
 
 [More projects →](https://github.com/Harshit-2118?tab=repositories&type=source) · [QuantumSafe Scanner](https://github.com/Harshit-2118/quantum-safe)
@@ -21,23 +21,61 @@ I build ML experiments and contribute to open-source libraries. I’m especially
 A selection of my work across 24 repositories. [All pull requests](https://github.com/pulls?q=is%3Apr+author%3AHarshit-2118+is%3Apublic) · [Merged pull requests](https://github.com/pulls?q=is%3Apr+author%3AHarshit-2118+is%3Amerged+is%3Apublic)
 
 <table>
-<tr><td width="38%"><a href="https://github.com/pytorch/pytorch/pull/211719"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/forge-still.svg"><img width="100%" src="assets/v3/forge-cycle.svg" alt="A glowing furnace and rising embers"></picture></a></td><td><h3><a href="https://github.com/pytorch/pytorch/pull/211719">PyTorch</a></h3><p>Keeping the storage size of aliased inputs consistent between tracing and execution in AOTAutograd.</p><a href="https://github.com/pytorch/pytorch/pull/211719">PR #211719 →</a> · <a href="https://github.com/pytorch/pytorch/issues/211952">Graph reuse investigation</a></td></tr>
-<tr><td width="38%"><a href="https://github.com/opencv/opencv/pull/32138"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/focus-still.svg"><img width="100%" src="assets/v3/focus-cycle.svg" alt="A camera scanning a mountain landscape"></picture></a></td><td><h3><a href="https://github.com/opencv/opencv/pull/32138">OpenCV</a></h3><p>Correcting output shapes and values when the ONNX importer reads channels-last quantized pooling models.</p><a href="https://github.com/opencv/opencv/pull/32138">PR #32138 →</a></td></tr>
-<tr><td width="38%"><a href="https://github.com/lenskit/lkpy/pull/1299"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/starscope-still.svg"><img width="100%" src="assets/v3/starscope-cycle.svg" alt="A telescope under a pulsing constellation"></picture></a></td><td><h3><a href="https://github.com/lenskit/lkpy/pull/1299">LensKit</a></h3><p>Counting unique recommendations with Rust and Arrow, and measuring when cached NumPy IDs are faster.</p><a href="https://github.com/lenskit/lkpy/pull/1299">PR #1299 →</a></td></tr>
+<tr><td width="38%"><a href="https://github.com/pytorch/pytorch/pull/211719"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/forge-still.svg"><img width="100%" src="assets/station/forge-cycle.svg" alt="A glowing furnace and rising embers"></picture></a></td><td><h3><a href="https://github.com/pytorch/pytorch/pull/211719">PyTorch</a></h3><p>Keeping the storage size of aliased inputs consistent between tracing and execution in AOTAutograd.</p><a href="https://github.com/pytorch/pytorch/pull/211719">PR #211719 →</a><br><!-- signal pytorch/pytorch/211719 --><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/station/open-still.svg"><img width="92" src="assets/station/open.svg" alt="open PR"></picture><!-- end signal --> · <a href="https://github.com/pytorch/pytorch/issues/211952">Graph reuse investigation</a></td></tr>
+<tr><td width="38%"><a href="https://github.com/opencv/opencv/pull/32138"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/focus-still.svg"><img width="100%" src="assets/station/focus-cycle.svg" alt="A camera scanning a mountain landscape"></picture></a></td><td><h3><a href="https://github.com/opencv/opencv/pull/32138">OpenCV</a></h3><p>Correcting output shapes and values when the ONNX importer reads channels-last quantized pooling models.</p><a href="https://github.com/opencv/opencv/pull/32138">PR #32138 →</a><br><!-- signal opencv/opencv/32138 --><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/station/open-still.svg"><img width="92" src="assets/station/open.svg" alt="open PR"></picture><!-- end signal --></td></tr>
+<tr><td width="38%"><a href="https://github.com/lenskit/lkpy/pull/1299"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/starscope-still.svg"><img width="100%" src="assets/station/starscope-cycle.svg" alt="A telescope under a pulsing constellation"></picture></a></td><td><h3><a href="https://github.com/lenskit/lkpy/pull/1299">LensKit</a></h3><p>Counting unique recommendations with Rust and Arrow, and measuring when cached NumPy IDs are faster.</p><a href="https://github.com/lenskit/lkpy/pull/1299">PR #1299 →</a><br><!-- signal lenskit/lkpy/1299 --><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/station/open-still.svg"><img width="92" src="assets/station/open.svg" alt="open PR"></picture><!-- end signal --></td></tr>
 </table>
+
+### Contribution city
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/station/skyline-still.svg"><img width="100%" src="assets/station/skyline.svg" alt="Merged PRs in external repositories, with counts listed below"></picture>
+
+<details>
+<summary>One tower per external repository · taller towers mean more merged PRs</summary>
+
+<!-- towers -->
+<ul>
+<li>OpenAgentHQ/openagent-eval · 8</li>
+<li>Priyanshu-byte-coder/devtrack · 3</li>
+<li>apache/burr · 1</li>
+<li>data-apis/array-api-compat · 1</li>
+<li>data-apis/array-api-strict · 1</li>
+<li>kozistr/pytorch_optimizer · 1</li>
+<li>kaushikharsh99/PruneQuest · 1</li>
+<li>embeddings-benchmark/mteb · 1</li>
+<li>modelscope/ms-swift · 1</li>
+<li>turboderp-org/exllamav3 · 1</li>
+<li>comet-ml/opik · 1</li>
+<li>pydata/xarray · 1</li>
+<li>zarr-developers/zarr-python · 1</li>
+</ul>
+<!-- end towers -->
+</details>
 
 ### Recently merged
 
-Latest 10 public PRs, grouped by repository. The date and title show the newest merge in each group.
+Latest merge in each of six external repositories.
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/station/departures-still.svg"><img width="100%" src="assets/station/departures.svg" alt="Latest merged PR from each of six recently active repositories"></picture>
+
+<details>
+<summary>Browse the latest 10 external merges</summary>
 
 <!-- recent-merges:start -->
 <ul>
-<li><strong>OpenAgentHQ/openagent-eval</strong> · 2026-12-30<br>docs(examples): evaluate a local RAG pipeline with the SDK and CLI<br><a href="https://github.com/OpenAgentHQ/openagent-eval/pull/708">#708</a> · <a href="https://github.com/OpenAgentHQ/openagent-eval/pull/716">#716</a> · <a href="https://github.com/OpenAgentHQ/openagent-eval/pull/715">#715</a> · <a href="https://github.com/OpenAgentHQ/openagent-eval/pull/711">#711</a> · <a href="https://github.com/OpenAgentHQ/openagent-eval/pull/673">#673</a> · <a href="https://github.com/OpenAgentHQ/openagent-eval/pull/671">#671</a> · <a href="https://github.com/OpenAgentHQ/openagent-eval/pull/483">#483</a></li>
-<li><strong>Priyanshu-byte-coder/devtrack</strong> · 2026-12-30<br>fix(cv): avoid overstating repository coverage in the merged PR summary<br><a href="https://github.com/Priyanshu-byte-coder/devtrack/pull/5547">#5547</a></li>
-<li><strong>apache/burr</strong> · 2026-12-30<br>Keep previously built graphs unchanged when reusing GraphBuilder<br><a href="https://github.com/apache/burr/pull/1117">#1117</a></li>
-<li><strong>data-apis/array-api-compat</strong> · 2026-12-29<br>Preserve complex components and signed zeros in the PyTorch round implementation<br><a href="https://github.com/data-apis/array-api-compat/pull/499">#499</a></li>
+<li><a href="https://github.com/OpenAgentHQ/openagent-eval/pull/708">OpenAgentHQ/openagent-eval #708</a> · docs(examples): evaluate a local RAG pipeline with the SDK and CLI</li>
+<li><a href="https://github.com/OpenAgentHQ/openagent-eval/pull/716">OpenAgentHQ/openagent-eval #716</a> · fix(metrics): keep the requested cutoff when scoring short retrieval results</li>
+<li><a href="https://github.com/OpenAgentHQ/openagent-eval/pull/715">OpenAgentHQ/openagent-eval #715</a> · fix(metrics): ignore blank retrieval references without shifting ranks</li>
+<li><a href="https://github.com/OpenAgentHQ/openagent-eval/pull/711">OpenAgentHQ/openagent-eval #711</a> · fix(metrics): reject nonstandard JSON constants in schema conformance</li>
+<li><a href="https://github.com/OpenAgentHQ/openagent-eval/pull/673">OpenAgentHQ/openagent-eval #673</a> · fix(metrics): preserve shared NLI predictions during safety checks</li>
+<li><a href="https://github.com/OpenAgentHQ/openagent-eval/pull/671">OpenAgentHQ/openagent-eval #671</a> · fix(metrics): prevent missing ground truth from receiving a perfect F1 score</li>
+<li><a href="https://github.com/Priyanshu-byte-coder/devtrack/pull/5547">Priyanshu-byte-coder/devtrack #5547</a> · fix(cv): avoid overstating repository coverage in the merged PR summary</li>
+<li><a href="https://github.com/apache/burr/pull/1117">apache/burr #1117</a> · Keep previously built graphs unchanged when reusing GraphBuilder</li>
+<li><a href="https://github.com/OpenAgentHQ/openagent-eval/pull/483">OpenAgentHQ/openagent-eval #483</a> · perf: reuse NLI predictions across metrics within an evaluation item</li>
+<li><a href="https://github.com/data-apis/array-api-compat/pull/499">data-apis/array-api-compat #499</a> · Preserve complex components and signed zeros in the PyTorch round implementation</li>
 </ul>
 <!-- recent-merges:end -->
+</details>
 
 <details>
 <summary>21 more repositories · ML systems, evaluation and data tools</summary>
@@ -52,3 +90,9 @@ Latest 10 public PRs, grouped by repository. The date and title show the newest 
 <p><strong>Merged</strong> · <a href="https://github.com/apache/burr/pull/1117">Apache Burr</a> · <a href="https://github.com/data-apis/array-api-compat/pull/499">Array API Compat</a> · <a href="https://github.com/data-apis/array-api-strict/pull/262">Array API Strict</a> · <a href="https://github.com/pydata/xarray/pull/12038">xarray</a> · <a href="https://github.com/zarr-developers/zarr-python/pull/4696">Zarr</a></p>
 <p><strong>Other submissions</strong> · <a href="https://github.com/holoviz/hvplot/pull/1799">hvPlot</a> · <a href="https://github.com/pandas-dev/pandas/pull/73193">pandas</a></p>
 </details>
+
+---
+
+[Vote for the next train](https://github.com/Harshit-2118/Harshit-2118/issues/1) · [Start a public conversation](https://github.com/Harshit-2118/Harshit-2118/issues/new?title=Hello%20Harshit)
+
+<a href="https://github.com/Harshit-2118/Harshit-2118/issues/1"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/station/pier-still.svg"><img width="100%" src="assets/station/pier-express.svg" alt="A train leaves Waterfront station for the tunnel. Vote for the next train."></picture></a>
