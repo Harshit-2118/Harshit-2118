@@ -126,7 +126,36 @@ def skyline(counts):
     save("skyline",198,s)
 
 
-def render(prs, states, train):
+def update_credits(text, prs, extra):
+    # The portfolio feed omits the two credits already in its static HTML.
+    credits = {
+        "https://github.com/deepset-ai/haystack/pull/13789": "Haystack",
+        "https://github.com/huggingface/sentence-transformers/pull/4514": "Sentence Transformers",
+    }
+    authored = {p["url"].lower() for p in prs}
+    previous = text.split("<!-- breakdown -->")[1].split("<!-- /breakdown -->")[0]
+    for url in re.findall(r"https://github\.com/[\w.-]+/[\w.-]+/pull/\d+", previous):
+        credits.setdefault(url, url.split("/")[4])
+    for item in extra:
+        url = item.get("url", "").lower()
+        match = re.fullmatch(r"https://github\.com/([\w.-]+)/([\w.-]+)/pull/\d+", url)
+        if (match and match[1] != "harshit-2118" and item.get("role") == "co-author"
+                and re.fullmatch("[a-f0-9]{40}", item.get("sha") or "")):
+            credits.setdefault(url, match[2])
+    links = [f'<a href="{url}">{label}</a>' for url,label in credits.items() if url not in authored]
+    fields = {
+        "credited": len(authored) + len(links),
+        "agent": sum(url.startswith("https://github.com/openagenthq/openagent-eval/pull/") for url in authored),
+        "breakdown": f"{len(authored)} authored merges · {len(links)} co-author credits ({', '.join(links)})",
+    }
+    for key, value in fields.items():
+        before, rest = text.split(f"<!-- {key} -->")
+        _, after = rest.split(f"<!-- /{key} -->")
+        text = f"{before}<!-- {key} -->{value}<!-- /{key} -->{after}"
+    return text
+
+
+def render(prs, states, train, extra=()):
     prs = [pr for pr in prs if not pr["repository"]["nameWithOwner"].lower().startswith("harshit-2118/")]
     prs = sorted(prs,key=lambda p:(p["mergedAt"],p["url"]),reverse=True)
     counts = Counter(p["repository"]["nameWithOwner"] for p in prs)
@@ -138,7 +167,7 @@ def render(prs, states, train):
     board(list(recent.values()))
     skyline(counts)
     path = Path("README.md")
-    text = path.read_text()
+    text = update_credits(path.read_text(), prs, extra)
     for track, status in zip(TRACK, states):
         assert status in ("merged","open","closed")
         tag = f"<!-- signal {track} -->"
@@ -168,4 +197,11 @@ def picture(name, alt, width="100%"):
 
 if __name__ == "__main__":
     poll = api("repos/Harshit-2118/Harshit-2118/issues/1")
-    render(public_merges(), [state(t) for t in TRACK], winner(poll["reactions"]))
+    try:
+        feed = api("repos/Harshit-2118/harshit-2118.github.io/contents/activity.json?ref=orbit-data",
+                   "-H", "Accept: application/vnd.github.raw+json")
+        extra = feed["credits"]
+    except (subprocess.CalledProcessError, KeyError, ValueError):
+        print("Portfolio feed unavailable, retaining published co-author credits")
+        extra = []
+    render(public_merges(), [state(t) for t in TRACK], winner(poll["reactions"]), extra)
