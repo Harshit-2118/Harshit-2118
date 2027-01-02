@@ -1,6 +1,6 @@
 <picture><source media="(max-width: 600px) and (prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="assets/station/mobile-day-still.svg"><source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/station/mobile-still.svg"><source media="(max-width: 600px)" srcset="assets/line/bay-mobile.svg"><source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="assets/station/day-still.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/station/nightline-still.svg"><img width="100%" src="assets/line/bay.svg" alt="Harshit Upadhyay · LLM research and evaluation · Four trains cross the bay from sunrise to moonlight"></picture>
 
-<p align="center"><sub><strong><a href="#open-source"><!-- credited -->27<!-- /credited --> credited upstream contributions</a> · CHRIST University · IEEE research · Ex-Increff intern</strong></sub></p>
+<p align="center"><sub><strong><a href="#open-source"><!-- credited -->28<!-- /credited --> credited upstream contributions</a> · CHRIST University · IEEE research · Ex-Increff intern</strong></sub></p>
 
 <p align="center"><a href="#selected-projects"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/station/nav-projects-still.svg"><img width="24%" src="assets/station/nav-projects.svg" alt="Projects"></picture></a><a href="#open-source"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/station/nav-open-still.svg"><img width="24%" src="assets/station/nav-open.svg" alt="Open source"></picture></a><a href="https://harshit-2118.github.io/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/station/nav-portfolio-still.svg"><img width="24%" src="assets/station/nav-portfolio.svg" alt="Portfolio"></picture></a><a href="https://github.com/Harshit-2118/Harshit-2118/issues/new?title=Hello%20Harshit"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/station/nav-contact-still.svg"><img width="24%" src="assets/station/nav-contact.svg" alt="Contact via public GitHub issue"></picture></a></p>
 
@@ -20,7 +20,7 @@ I study how to evaluate language models and when a larger model is worth the ext
 
 ## Open source
 
-<p><!-- breakdown -->25 authored merges · 2 co-author credits (<a href="https://github.com/deepset-ai/haystack/pull/13789">Haystack</a>, <a href="https://github.com/huggingface/sentence-transformers/pull/4514">Sentence Transformers</a>)<!-- /breakdown --></p>
+<p><!-- breakdown -->26 authored merges · 2 co-author credits (<a href="https://github.com/deepset-ai/haystack/pull/13789">Haystack</a>, <a href="https://github.com/huggingface/sentence-transformers/pull/4514">Sentence Transformers</a>)<!-- /breakdown --></p>
 
 [All pull requests](https://github.com/pulls?q=is%3Apr+author%3AHarshit-2118+is%3Apublic+-user%3AHarshit-2118) · [Merged pull requests](https://github.com/pulls?q=is%3Apr+author%3AHarshit-2118+is%3Amerged+is%3Apublic+-user%3AHarshit-2118)
 
@@ -41,8 +41,8 @@ I study how to evaluate language models and when a larger model is worth the ext
 <!-- towers -->
 <ul>
 <li>OpenAgentHQ/openagent-eval · 8</li>
+<li>pydata/xarray · 3</li>
 <li>Priyanshu-byte-coder/devtrack · 3</li>
-<li>pydata/xarray · 2</li>
 <li>ML4SCI/DeepLense-AI-Scientist · 1</li>
 <li>h5netcdf/h5netcdf · 1</li>
 <li>apache/burr · 1</li>
@@ -70,6 +70,7 @@ Latest merge in each of six external repositories.
 
 <!-- recent-merges:start -->
 <ul>
+<li><a href="https://github.com/pydata/xarray/pull/12233">pydata/xarray #12233</a> · Fix weighted covariance ddof adjustment for partially overlapping weight coordinates</li>
 <li><a href="https://github.com/pydata/xarray/pull/12020">pydata/xarray #12020</a> · Fix extrapolation across mixed interpolation stages</li>
 <li><a href="https://github.com/ML4SCI/DeepLense-AI-Scientist/pull/1325">ML4SCI/DeepLense-AI-Scientist #1325</a> · fix(scripts): validate --test-root before dataset loading and LLM initialization</li>
 <li><a href="https://github.com/h5netcdf/h5netcdf/pull/359">h5netcdf/h5netcdf #359</a> · Fix scalar creation with absolute root paths in NETCDF4_CLASSIC</li>
@@ -79,7 +80,6 @@ Latest merge in each of six external repositories.
 <li><a href="https://github.com/OpenAgentHQ/openagent-eval/pull/711">OpenAgentHQ/openagent-eval #711</a> · fix(metrics): reject nonstandard JSON constants in schema conformance</li>
 <li><a href="https://github.com/OpenAgentHQ/openagent-eval/pull/673">OpenAgentHQ/openagent-eval #673</a> · fix(metrics): preserve shared NLI predictions during safety checks</li>
 <li><a href="https://github.com/OpenAgentHQ/openagent-eval/pull/671">OpenAgentHQ/openagent-eval #671</a> · fix(metrics): prevent missing ground truth from receiving a perfect F1 score</li>
-<li><a href="https://github.com/Priyanshu-byte-coder/devtrack/pull/5547">Priyanshu-byte-coder/devtrack #5547</a> · fix(cv): avoid overstating repository coverage in the merged PR summary</li>
 </ul>
 <!-- recent-merges:end -->
 </details>
